@@ -79,10 +79,15 @@ I believe in continuous learning, challenging myself, and growing a little every
 - Worked with MongoDB and Mongoose for database connectivity.
 - Practised handling user credentials and backend API requests.
 
-**Repository:** [Login & Authentication Application](PASTE_YOUR_REPOSITORY_LINK_HERE)
+**Repository:** [Login & Authentication Application](https://github.com/Harini774-alt/fullstack-backend)
+
+### 5.3 Calculator Application
+A simple calculator built using HTML,CSS and Javascript, featuring a clean and user-friendly interface for performing basic arithmetic operations. This project helped me practise structuring web pages with HTML and styling layouts and components using CSS.
+
+**Repository:** [Calculator Application](https://github.com/Harini774-alt/CalculatorApp)
 
 ## 6. 📫 Connect With Me
 
-- **LinkedIn:** [Your LinkedIn Profile](PASTE_YOUR_LINK_HERE)
+- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/harini-saba-264039393/)
 - **GitHub:** [Harini774-alt](https://github.com/Harini774-alt)
 - **Email:** harini2570019@ssn.edu.in
