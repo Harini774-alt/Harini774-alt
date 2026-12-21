@@ -71,7 +71,7 @@ I believe in continuous learning, challenging myself, and growing a little every
 - Practised DOM manipulation, event handling and JavaScript fundamentals.
 - Built collaboratively while learning frontend development.
 
-**Repository:** [To-Do List Application](PASTE_YOUR_REPOSITORY_LINK_HERE)
+**Repository:** [To-Do List Application](https://github.com/Harini774-alt/todo-app)
 
 ### 5.2 Login & Authentication Application
 
