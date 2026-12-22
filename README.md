@@ -89,7 +89,7 @@ A simple calculator built using HTML,CSS and Javascript, featuring a clean and u
 ## 6. Coding Profiles & Practice
 
 - **NeetCode 75:** Currently practising the roadmap; completed approximately 20/75 problems.
-- **LeetCode:** [View my profile](https://neetcode.io/practice/practice/blind75)
+- **LeetCode:** [View my profile](https://neetcode.io/user/ChromeChunin998)
 
 
 
