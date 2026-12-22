@@ -86,7 +86,14 @@ A simple calculator built using HTML,CSS and Javascript, featuring a clean and u
 
 **Repository:** [Calculator Application](https://github.com/Harini774-alt/CalculatorApp)
 
-## 6. 📫 Connect With Me
+## 6. Coding Profiles & Practice
+
+- **NeetCode 75:** Currently practising the roadmap; completed approximately 30/75 problems.
+- **LeetCode:** [View my profile](https://neetcode.io/practice/practice/blind75)
+
+
+
+## 7. 📫 Connect With Me
 
 - **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/harini-saba-264039393/)
 - **GitHub:** [Harini774-alt](https://github.com/Harini774-alt)
